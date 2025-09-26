@@ -1,8 +1,6 @@
-import { AboutMeEditor } from './about-me-editor';
 import {
   Card,
   CardContent,
-  CardDescription,
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
@@ -33,20 +31,6 @@ Jennifer thrives in collaborative environments and is passionate about building 
               <p key={index}>{paragraph}</p>
             ))}
           </div>
-        </CardContent>
-      </Card>
-
-      <Card>
-        <CardHeader>
-          <CardTitle>AI-Powered Bio Refinement</CardTitle>
-          <CardDescription>
-            Want to see how an AI would improve my bio? Use the tool below to
-            get a refined version. This is a demonstration of integrating
-            Generative AI into a web application.
-          </CardDescription>
-        </CardHeader>
-        <CardContent>
-          <AboutMeEditor initialText={currentBio} />
         </CardContent>
       </Card>
     </div>
