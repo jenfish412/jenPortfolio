@@ -12,7 +12,7 @@
 
 - Background color: Light gray (#F2F2F2) for a neutral and professional feel.
 - Primary color: Soft blue (#A0B9C8) to provide a light pop of color and a sense of calm professionalism.
-- Accent color: Pale gold (#D4A373) for highlighting important sections or calls to action, giving an impression of quality without overwhelming.
+- Accent color: Light Purple (#D4A373) for highlighting important sections or calls to action, giving an impression of quality without overwhelming.
 - Body font: 'PT Sans' a humanist sans-serif providing a balance of modern and approachable for readable content.
 - Headline font: 'Playfair', a modern serif with high contrast, for an elegant, high-end feel in headings; using 'PT Sans' for body text.
 - Use minimalist, line-style icons for navigation and section headers.
