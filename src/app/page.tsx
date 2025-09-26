@@ -11,7 +11,10 @@ export default function Home() {
 
   return (
     <div className="flex flex-col items-center justify-center py-12 text-center md:py-24">
-      <div className="relative mb-6 h-48 w-48 md:h-64 md:w-64">
+      <h1 className="font-headline text-4xl font-bold tracking-tight md:text-6xl">
+        Jennifer Fish
+      </h1>
+      <div className="relative my-6 h-48 w-48 md:h-64 md:w-64">
         {heroImage && (
           <Image
             src={heroImage.imageUrl}
@@ -24,9 +27,6 @@ export default function Home() {
           />
         )}
       </div>
-      <h1 className="font-headline text-4xl font-bold tracking-tight md:text-6xl">
-        Jennifer Fish
-      </h1>
       <p className="mt-4 max-w-2xl text-lg text-muted-foreground md:text-xl">
         A passionate and creative developer building beautiful and functional web
         experiences.
