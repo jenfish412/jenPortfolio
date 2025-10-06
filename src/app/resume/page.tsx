@@ -1,47 +1,56 @@
-import { Button } from '@/components/ui/button';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Badge } from '@/components/ui/badge';
-import { Download, Briefcase, GraduationCap, Star } from 'lucide-react';
-import Link from 'next/link';
+import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
+import { Download, Briefcase, GraduationCap, Star } from "lucide-react";
+import Link from "next/link";
 
 const workExperience = [
   {
-    role: 'Senior Frontend Developer',
-    company: 'Tech Solutions Inc.',
-    period: '2020 - Present',
+    role: "Senior Associate Software Engineer",
+    company: "Capital One",
+    period: "2025 - Present",
     description:
-      'Led the development of a new client-facing dashboard using Next.js and TypeScript. Mentored junior developers and improved code quality through rigorous code reviews and pair programming sessions.',
+      "Led the development of a new rules dashboard using React, Next.js, TypeScript, and AWS. Mentored junior developers and improved code quality through rigorous code reviews and pair programming sessions.",
   },
   {
-    role: 'Software Developer',
-    company: 'Innovate Co.',
-    period: '2018 - 2020',
+    role: "Solutions Engineering Consultant",
+    company: "Deloitte Consulting LLP",
+    period: "2023 - 2025",
     description:
-      'Developed and maintained features for a large-scale e-commerce platform using React and Redux. Collaborated with UX/UI designers to create responsive and user-friendly interfaces.',
+      "Designed and developed a full-stack enterprise Grants Management System for the State of Texas Health and Human Services Commission. Collaborated with client stakeholders and UX/UI designers to develop responsive and user-friendly interfaces and functionality that power the end-to-end grants lifecycle.",
   },
 ];
 
 const education = [
   {
-    degree: 'B.S. in Computer Science',
-    institution: 'University of Technology',
-    period: '2014 - 2018',
+    degree: "B.S. in Computer Science and Applied Mathematics",
+    institution: "Vanderbilt University",
+    period: "2019 - 2023",
   },
 ];
 
 const skills = [
-  'JavaScript',
-  'TypeScript',
-  'React',
-  'Next.js',
-  'Node.js',
-  'GraphQL',
-  'Tailwind CSS',
-  'Figma',
-  'CI/CD',
-  'Agile Methodologies',
-  'Jest',
-  'Cypress',
+  "JavaScript",
+  "TypeScript",
+  "React",
+  "Next.js",
+  "Node.js",
+  "HTML/CSS",
+  "Python",
+  "Tailwind CSS",
+  "C++",
+  "SQL",
+  "NoSQL",
+  "AWS",
+  "Figma",
+  "CI/CD",
+  "Swift",
+  "Git",
+  "Agile Methodologies",
+  "Salesforce",
+  "LWC",
+  "Apex",
+  "Tableau",
 ];
 
 export default function ResumePage() {
@@ -49,7 +58,9 @@ export default function ResumePage() {
     <div className="space-y-8">
       <div className="flex flex-col items-start justify-between gap-4 md:flex-row md:items-center">
         <div>
-          <h1 className="font-headline text-3xl font-bold md:text-4xl">Resume</h1>
+          <h1 className="font-headline text-3xl font-bold md:text-4xl">
+            Resume
+          </h1>
           <p className="mt-2 text-lg text-muted-foreground">
             My professional experience, skills, and education.
           </p>
@@ -95,7 +106,9 @@ export default function ResumePage() {
             {education.map((edu, index) => (
               <div key={index}>
                 <h3 className="text-lg font-semibold">{edu.degree}</h3>
-                <p className="text-md text-muted-foreground">{edu.institution}</p>
+                <p className="text-md text-muted-foreground">
+                  {edu.institution}
+                </p>
                 <p className="text-sm text-muted-foreground">{edu.period}</p>
               </div>
             ))}

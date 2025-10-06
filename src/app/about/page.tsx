@@ -1,14 +1,8 @@
-import {
-  Card,
-  CardContent,
-  CardHeader,
-  CardTitle,
-} from '@/components/ui/card';
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
 export default function AboutPage() {
-  const currentBio = `Jennifer Fish is a dedicated software developer with a knack for creating elegant and efficient solutions. With over 5 years of experience in the tech industry, she has honed her skills in full-stack development, with a particular focus on modern JavaScript frameworks like React and Next.js.
-  
-Jennifer thrives in collaborative environments and is passionate about building products that not only meet technical requirements but also provide a seamless and enjoyable user experience. When she's not coding, you can find her exploring new hiking trails, experimenting with new recipes, or contributing to open-source projects.`;
+  const currentBio = `Jennifer Fish is a dedicated software developer with a knack for creating elegant and intuitive solutions. She graduated magna cum laude from Vanderbilt University with a B.S. in Computer Science and Applied Mathematics in May 2023. She has a broad range of technical expertise, but has honed her skills in Full-Stack development, Cloud Architecture, UI Engineering, and Machine Learning. 
+                      Jennifer thrives in collaborative environments and is passionate about building products that not only meet technical requirements but also provide a seamless user experience. When she's not coding, you can find her exploring new hiking  and running trails, skiing black diamonds, playing piano, and practicing yoga.`;
 
   return (
     <div className="space-y-8">
@@ -27,7 +21,7 @@ Jennifer thrives in collaborative environments and is passionate about building 
         </CardHeader>
         <CardContent>
           <div className="max-w-none space-y-4 text-foreground">
-            {currentBio.split('\n\n').map((paragraph, index) => (
+            {currentBio.split("\n\n").map((paragraph, index) => (
               <p key={index}>{paragraph}</p>
             ))}
           </div>

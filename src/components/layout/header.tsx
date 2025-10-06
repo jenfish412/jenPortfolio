@@ -1,18 +1,18 @@
-'use client';
+"use client";
 
-import Link from 'next/link';
-import { usePathname } from 'next/navigation';
-import { useState } from 'react';
-import { cn } from '@/lib/utils';
-import { Button } from '@/components/ui/button';
-import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
-import { Menu, CodeXml } from 'lucide-react';
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { useState } from "react";
+import { cn } from "@/lib/utils";
+import { Button } from "@/components/ui/button";
+import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { Menu, CodeXml } from "lucide-react";
 
 const navLinks = [
-  { href: '/', label: 'Home' },
-  { href: '/about', label: 'About Me' },
-  { href: '/resume', label: 'Resume' },
-  { href: '/projects', label: 'Projects' },
+  { href: "/", label: "Home" },
+  { href: "/about", label: "About Me" },
+  { href: "/resume", label: "Resume" },
+  { href: "/projects", label: "Projects" },
 ];
 
 export function Header() {
@@ -25,7 +25,7 @@ export function Header() {
         <div className="flex h-16 items-center justify-between">
           <Link
             href="/"
-            className="flex items-center gap-2 font-headline text-xl font-bold text-foreground"
+            className="flex items-center gap-2 font-headline text-xl text-foreground"
           >
             <CodeXml className="h-6 w-6 text-accent" />
             <span>Jennifer Fish</span>
@@ -36,10 +36,10 @@ export function Header() {
                 key={link.href}
                 href={link.href}
                 className={cn(
-                  'font-medium text-muted-foreground transition-colors hover:text-foreground',
+                  "font-medium text-muted-foreground transition-colors hover:text-foreground",
                   (pathname === link.href ||
-                    (link.href !== '/' && pathname.startsWith(link.href))) &&
-                    'font-semibold text-foreground'
+                    (link.href !== "/" && pathname.startsWith(link.href))) &&
+                    "font-semibold text-foreground"
                 )}
               >
                 {link.label}
@@ -70,11 +70,11 @@ export function Header() {
                       href={link.href}
                       onClick={() => setIsMobileMenuOpen(false)}
                       className={cn(
-                        'text-lg font-medium text-muted-foreground transition-colors hover:text-foreground',
+                        "text-lg font-medium text-muted-foreground transition-colors hover:text-foreground",
                         (pathname === link.href ||
-                          (link.href !== '/' &&
+                          (link.href !== "/" &&
                             pathname.startsWith(link.href))) &&
-                          'text-foreground'
+                          "text-foreground"
                       )}
                     >
                       {link.label}

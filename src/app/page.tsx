@@ -1,17 +1,17 @@
-import Image from 'next/image';
-import Link from 'next/link';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { Button } from '@/components/ui/button';
-import { ArrowRight } from 'lucide-react';
+import Image from "next/image";
+import Link from "next/link";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { Button } from "@/components/ui/button";
+import { ArrowRight } from "lucide-react";
 
 export default function Home() {
   const heroImage = PlaceHolderImages.find(
-    (p) => p.id === 'jennifer-fish-portrait'
+    (p) => p.id === "jennifer-fish-portrait"
   );
 
   return (
-    <div className="flex flex-col items-center justify-center py-12 text-center md:py-24">
-      <h1 className="font-headline text-4xl font-bold tracking-tight md:text-6xl">
+    <div className="flex flex-col items-center justify-center py-12 text-center md:py-12">
+      <h1 className="font-headline text-4xl tracking-tight md:text-6xl">
         Jennifer Fish
       </h1>
       <div className="relative my-6 h-48 w-48 md:h-64 md:w-64">
@@ -27,9 +27,9 @@ export default function Home() {
           />
         )}
       </div>
-      <p className="mt-4 max-w-2xl text-lg text-muted-foreground md:text-xl">
-        A passionate and creative developer building beautiful and functional web
-        experiences.
+      <p className="mt-4 max-w-xl text-lg text-muted-foreground md:text-xl pt-4">
+        A passionate and creative full-stack developer building beautiful and
+        intuitive web experiences.
       </p>
       <div className="mt-8 flex gap-4">
         <Button
